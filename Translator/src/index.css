@@ -1,0 +1,22 @@
+/* 1. @import must be FIRST */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* 2. Then the Tailwind directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Then your custom styles */
+body {
+  font-family: 'Inter', sans-serif;
+  @apply bg-[#f8fafc] text-slate-900;
+  margin: 0;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full;
+}
